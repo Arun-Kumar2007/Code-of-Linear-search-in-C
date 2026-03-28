@@ -1,0 +1,1 @@
+# Code-of-Linear-search-in-C
